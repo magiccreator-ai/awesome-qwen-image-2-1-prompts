@@ -9,15 +9,15 @@
 
 **[ビジュアルギャラリーを見る](<https://magiccreator.ai/ja/qwen-image-2-1-prompts>)** · [Qwen Image 2.1を試す](<https://magiccreator.ai/ja/model/qwen-image-2-1>) · [プロンプトを推薦する](<https://github.com/magiccreator-ai/awesome-qwen-image-2-1-prompts/issues/new?template=prompt-suggestion.md>)
 
-現在、厳選した**29件のプロンプトと作例**を掲載（出典の最新確認日：**2026-09-26**）。画像とプロンプトの権利・クレジットは元の作者に帰属します。掲載は、MagicCreatorが各結果を独自に再現したことを意味しません。
+現在、厳選した**34件のプロンプトと作例**を掲載（出典の最新確認日：**2026-09-28**）。画像とプロンプトの権利・クレジットは元の作者に帰属します。掲載は、MagicCreatorが各結果を独自に再現したことを意味しません。
 
 ## 目次
 
 - [透明素材](#transparent-assets) (2)
-- [複数参照画像](#multi-reference) (5)
-- [文字・レイアウト](#text-and-layout) (8)
-- [精密な編集](#precise-edits) (4)
-- [クリエイティブ生成](#creative-generation) (10)
+- [複数参照画像](#multi-reference) (6)
+- [文字・レイアウト](#text-and-layout) (9)
+- [精密な編集](#precise-edits) (6)
+- [クリエイティブ生成](#creative-generation) (11)
 - [プロンプトを推薦する](#suggest-a-prompt)
 
 <a id="transparent-assets"></a>
@@ -205,6 +205,26 @@ Keep the character and pose in <image1> unchanged, put this Rolex wristwatch fro
 **作者:** u/Hoje-Na-IA
 
 [元の出典](<https://www.reddit.com/r/StableDiffusion/comments/1wokni7/qwen_image_21_is_an_editing_beast/>) · [MagicCreatorギャラリーで見る](<https://magiccreator.ai/ja/qwen-image-2-1-prompts#preserve-shape-product-swaps>)
+
+<a id="identity-board-two-reference-poster"></a>
+
+### 本人性ボードを作り、2枚参照のポスターで再利用する
+
+[![キャラクター本人性シート、ハードウェア参照、測定値のテキストブロックを組み合わせたQwen Image 2.1ポスター](<https://pbs.twimg.com/media/HSxuRpCb0AAMFCW.jpg?name=orig>)](<https://x.com/yume_arasaki/status/2102176739359404499>)
+
+ローカルワークフローで1枚のキャラクター参照から表情、三面図、アクションポーズを作り、そのシートとハードウェア写真を文字量の多いポスターに組み合わせます。
+
+**モデル:** Qwen-Image 2.1 INT8 · **モード:** ワークフロー · **入力:** 2枚の画像
+
+_作者は、この事例で再利用できるプロンプトを公開していません。_
+
+#### 応用方法
+
+まず本人性、髪、目、衣装、色を固定する維持条件付きの参照ボードを作ります。次の工程でボードと商品写真に別々の役割を与え、正確な文言を明確に区切ったテキストブロックへ配置してください。
+
+**作者:** [Yume\_X](<https://x.com/yume_arasaki>)
+
+[Xの元投稿](<https://x.com/yume_arasaki/status/2102176739359404499>) · [MagicCreatorギャラリーで見る](<https://magiccreator.ai/ja/qwen-image-2-1-prompts#identity-board-two-reference-poster>)
 
 <a id="text-and-layout"></a>
 
@@ -422,6 +442,26 @@ A surreal nighttime photograph of a small roadside diner in the American desert,
 
 [Xの元投稿](<https://x.com/cocktailpeanut/status/2102177280831410461>) · [MagicCreatorギャラリーで見る](<https://magiccreator.ai/ja/qwen-image-2-1-prompts#moonlite-desert-diner>)
 
+<a id="int8-bf16-same-seed-spot-check"></a>
+
+### 同一プロンプト・同一seedでINT8とBF16を比較する
+
+[![INT8、BF16 DiT、完全BF16を同一seedで比較したQwen Image 2.1の出力](<https://pbs.twimg.com/media/HTLMrFkXMAAXaX5.jpg?name=orig>)](<https://x.com/sekiriously/status/2103969321890295976>)
+
+3段階の簡易検証で、プロンプト、seed、step数を固定し、1024解像度とネイティブ2Kにおける文字、透明度、レイアウト、細部を比較します。
+
+**モデル:** Qwen-Image 2.1 INT8 and BF16 · **モード:** ワークフロー · **入力:** 1枚の画像
+
+_作者は、この事例で再利用できるプロンプトを公開していません。_
+
+#### 応用方法
+
+量子化を公平に確認するため、プロンプト、seed、sampler、scheduler、step数、解像度を固定します。速度やメモリ削減を評価する前に、正確な文字、アルファ境界、小さな看板、構図、等倍クロップを比較してください。
+
+**作者:** [Seki](<https://x.com/sekiriously>)
+
+[Xの元投稿](<https://x.com/sekiriously/status/2103969321890295976>) · [MagicCreatorギャラリーで見る](<https://magiccreator.ai/ja/qwen-image-2-1-prompts#int8-bf16-same-seed-spot-check>)
+
 <a id="precise-edits"></a>
 
 ## 精密な編集
@@ -525,6 +565,56 @@ _作者は、この事例で再利用できるプロンプトを公開してい�
 **作者:** [Photogenic Weekend](<https://x.com/PhotogenicWeekE>)
 
 [Xの元投稿](<https://x.com/PhotogenicWeekE/status/2102156290172879136>) · [MagicCreatorギャラリーで見る](<https://magiccreator.ai/ja/qwen-image-2-1-prompts#sketch-to-realistic-character>)
+
+<a id="pigeon-flash-detail-enhancement"></a>
+
+### 4要素の編集プロンプトで鳩の写真を整える
+
+[![弱いフラッシュ、羽毛のディテール、ノイズ低減を指定してQwen Image 2.1で編集した鳩の写真](<https://pbs.twimg.com/media/HTOo3k6WAAAiqpk.jpg?name=orig>)](<https://x.com/ajaeger74/status/2104211489552740474>)
+
+短い編集指示で、被写体を作り替えずに高解像度化、控えめなフラッシュ、羽毛の精細化、ノイズ低減を求めます。
+
+**モデル:** Qwen-Image 2.1 · **モード:** 編集 · **入力:** 1枚の画像
+
+#### プロンプト
+
+**元のプロンプト** · `en`
+
+```text
+high resolution, SMALL flash lighting on the pigeon, fine feather details, reduce noise
+```
+
+#### 応用方法
+
+プロンプトは簡潔に保ち、希望する解像感、照明補正を1つ、重要な質感、減らしたいノイズを指定します。構図がずれる場合は維持条件を追加してください。
+
+**作者:** [Andi Jaeger](<https://x.com/ajaeger74>)
+
+[Xの元投稿](<https://x.com/ajaeger74/status/2104211489552740474>) · [MagicCreatorギャラリーで見る](<https://magiccreator.ai/ja/qwen-image-2-1-prompts#pigeon-flash-detail-enhancement>)
+
+<a id="official-single-image-sunset-background"></a>
+
+### 短い一文で写真の背景を置き換える
+
+公式の単一画像クイックスタートは、基本的な編集なら直接的な背景変更指示だけでも実行できることを示します。
+
+**モデル:** Qwen-Image 2.1 · **モード:** 編集 · **入力:** 1枚の画像
+
+#### プロンプト
+
+**公式クイックスタートのプロンプト** · `en`
+
+```text
+Change the background to a sunset beach
+```
+
+#### 応用方法
+
+変更先の環境を置き換え、前景の被写体を維持する、輪郭光を合わせる、元のクロップを保つなど、本当に必要な制約だけを追加してください。
+
+**作者:** Qwen
+
+[元の出典](<https://github.com/QwenLM/Qwen-Image-2.1#image-editing-single-image>) · [MagicCreatorギャラリーで見る](<https://magiccreator.ai/ja/qwen-image-2-1-prompts#official-single-image-sunset-background>)
 
 <a id="creative-generation"></a>
 
@@ -785,6 +875,50 @@ _作者は、この事例で再利用できるプロンプトを公開してい�
 **作者:** u/kosovack
 
 [元の出典](<https://www.reddit.com/r/StableDiffusion/comments/1wnqy2k/tried_out_qwenimage21_today_and_the_prompt/>) · [MagicCreatorギャラリーで見る](<https://magiccreator.ai/ja/qwen-image-2-1-prompts#candid-phone-camera-gallery>)
+
+<a id="ordinary-smartphone-photo-set"></a>
+
+### 説得力のある普通のスマートフォン写真を4種類生成する
+
+[![自然なフレーミングの失敗を含むQwen Image 2.1の家族セルフタイマー写真](<https://pbs.twimg.com/media/HTHEzG1bsAAYuTX.jpg?name=orig>)](<https://x.com/opener_ai/status/2103679016393924666>)
+
+4つの完全なプロンプトで、洗練されたAI風の美しさを、セルフタイマーの失敗、超広角の歪み、直射フラッシュ、不均一な飲食店照明へ置き換えます。
+
+**モデル:** Qwen-Image 2.1 · **モード:** 生成 · **入力:** なし
+
+#### プロンプト
+
+**画像altテキストの家族セルフタイマープロンプト** · `en`
+
+```text
+A holiday family photo taken with a phone on a self-timer in an apartment living room: exactly seven people from three generations squeezed onto and around a sofa. Grandfather is looking at something off to the side, one child is mid-blink, a teenager is half cut off at the frame edge, the mother is still adjusting her hair. Warm indoor lighting with a slight yellow cast, a festive table with food partly visible, slight tilt.
+```
+
+**画像altテキストのワンルーム物件写真プロンプト** · `en`
+
+```text
+A real-estate listing photo of a small studio apartment in Seoul, taken on a phone's ultra-wide camera from a corner of the room. Slight wide-angle distortion at the edges, the window is blown out white by daylight, a compact kitchen with a two-burner stove along one wall, a built-in wardrobe, a radiator, beige linoleum floor, and an empty bed frame. Clean but lived-in, no decoration, slightly cool white balance.
+```
+
+**画像altテキストの中古炊飯器出品プロンプト** · `en`
+
+```text
+A phone photo taken for a secondhand marketplace listing: a used white rice cooker placed on a living-room floor mat, shot from slightly above with the phone's flash on. Its power cord is coiled next to it with the original box behind it. Part of a sofa leg and a slipper are visible at the edge; the flash creates a hard shadow and a hot spot on the lid. Slightly off-center, no styling.
+```
+
+**画像altテキストの飲食店レビュープロンプト** · `en`
+
+```text
+An overhead phone photo for a restaurant review: a bubbling pot of kimchi stew on a portable gas burner at a Korean restaurant table, surrounded by small side dishes in stainless steel bowls, some already half-eaten, a bowl of rice, metal chopsticks and spoon, and a used napkin. Warm but uneven fluorescent lighting, slight steam haze on the lens, the edge of someone's sleeve in the corner.
+```
+
+#### 応用方法
+
+写真を撮った目的、スマートフォンのレンズや撮影方法、現実味のある欠点を2〜3個、画面端に偶然入る要素を説明します。素人らしい見た目と矛盾する高品質化の表現は避けてください。
+
+**作者:** [Jin.B](<https://x.com/opener_ai>)
+
+[Xの元投稿](<https://x.com/opener_ai/status/2103679016393924666>) · [MagicCreatorギャラリーで見る](<https://magiccreator.ai/ja/qwen-image-2-1-prompts#ordinary-smartphone-photo-set>)
 
 <a id="suggest-a-prompt"></a>
 

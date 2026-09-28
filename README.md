@@ -9,15 +9,15 @@ A curated collection of Qwen Image 2.1 prompts, workflows and widely shared exam
 
 **[Browse the visual gallery](<https://magiccreator.ai/qwen-image-2-1-prompts>)** · [Try Qwen Image 2.1](<https://magiccreator.ai/model/qwen-image-2-1>) · [Suggest a prompt](<https://github.com/magiccreator-ai/awesome-qwen-image-2-1-prompts/issues/new?template=prompt-suggestion.md>)
 
-The README currently includes **29 curated prompts and examples**, with sources reviewed through **2026-09-26**. Images and prompts remain attributed to their original creators. Inclusion does not mean MagicCreator independently reproduced every result.
+The README currently includes **34 curated prompts and examples**, with sources reviewed through **2026-09-28**. Images and prompts remain attributed to their original creators. Inclusion does not mean MagicCreator independently reproduced every result.
 
 ## Contents
 
 - [Transparent assets](#transparent-assets) (2)
-- [Multi-reference composition](#multi-reference) (5)
-- [Text and layout](#text-and-layout) (8)
-- [Precise edits](#precise-edits) (4)
-- [Creative generation](#creative-generation) (10)
+- [Multi-reference composition](#multi-reference) (6)
+- [Text and layout](#text-and-layout) (9)
+- [Precise edits](#precise-edits) (6)
+- [Creative generation](#creative-generation) (11)
 - [Suggest a prompt](#suggest-a-prompt)
 
 <a id="transparent-assets"></a>
@@ -205,6 +205,26 @@ Name the role of each image, state which geometry or pose must remain unchanged,
 **Shared by:** u/Hoje-Na-IA
 
 [Original source](<https://www.reddit.com/r/StableDiffusion/comments/1wokni7/qwen_image_21_is_an_editing_beast/>) · [View in the MagicCreator gallery](<https://magiccreator.ai/qwen-image-2-1-prompts#preserve-shape-product-swaps>)
+
+<a id="identity-board-two-reference-poster"></a>
+
+### Build an Identity Board, Then Reuse It in a Two-Reference Poster
+
+[![Qwen Image 2.1 poster combining a character identity sheet, hardware reference and measured text blocks](<https://pbs.twimg.com/media/HSxuRpCb0AAMFCW.jpg?name=orig>)](<https://x.com/yume_arasaki/status/2102176739359404499>)
+
+A local workflow turns one character reference into expressions, turnarounds and action poses, then combines that sheet with a hardware photo in a text-heavy poster.
+
+**Model:** Qwen-Image 2.1 INT8 · **Mode:** workflow · **Inputs:** 2 images
+
+_The creator did not publish a reusable prompt for this example._
+
+#### How to adapt it
+
+First make a reference board with a preserve clause for identity, hair, eyes, outfit and colors. In a second pass, assign the board and product photo separate roles, then place exact copy inside clearly defined text blocks.
+
+**Shared by:** [Yume\_X](<https://x.com/yume_arasaki>)
+
+[Original post on X](<https://x.com/yume_arasaki/status/2102176739359404499>) · [View in the MagicCreator gallery](<https://magiccreator.ai/qwen-image-2-1-prompts#identity-board-two-reference-poster>)
 
 <a id="text-and-layout"></a>
 
@@ -422,6 +442,26 @@ Swap the business, landscape and sign copy while keeping one impossible scale re
 
 [Original post on X](<https://x.com/cocktailpeanut/status/2102177280831410461>) · [View in the MagicCreator gallery](<https://magiccreator.ai/qwen-image-2-1-prompts#moonlite-desert-diner>)
 
+<a id="int8-bf16-same-seed-spot-check"></a>
+
+### Compare INT8 and BF16 With the Same Prompt and Seed
+
+[![Same-seed Qwen Image 2.1 comparison of INT8, BF16 DiT and full BF16 outputs](<https://pbs.twimg.com/media/HTLMrFkXMAAXaX5.jpg?name=orig>)](<https://x.com/sekiriously/status/2103969321890295976>)
+
+A three-tier spot check compares typography, transparency, layout and fine detail at 1024 and native 2K while holding prompt, seed and step count fixed.
+
+**Model:** Qwen-Image 2.1 INT8 and BF16 · **Mode:** workflow · **Inputs:** 1 image
+
+_The creator did not publish a reusable prompt for this example._
+
+#### How to adapt it
+
+For a clean quantization check, lock the prompt, seed, sampler, scheduler, steps and resolution. Compare exact text, alpha edges, small signage, composition and a one-to-one crop before judging speed or memory savings.
+
+**Shared by:** [Seki](<https://x.com/sekiriously>)
+
+[Original post on X](<https://x.com/sekiriously/status/2103969321890295976>) · [View in the MagicCreator gallery](<https://magiccreator.ai/qwen-image-2-1-prompts#int8-bf16-same-seed-spot-check>)
+
 <a id="precise-edits"></a>
 
 ## Precise edits
@@ -525,6 +565,56 @@ Upload a clean character drawing, list the identity and costume traits that must
 **Shared by:** [Photogenic Weekend](<https://x.com/PhotogenicWeekE>)
 
 [Original post on X](<https://x.com/PhotogenicWeekE/status/2102156290172879136>) · [View in the MagicCreator gallery](<https://magiccreator.ai/qwen-image-2-1-prompts#sketch-to-realistic-character>)
+
+<a id="pigeon-flash-detail-enhancement"></a>
+
+### Clean Up a Pigeon Photo With a Four-Part Edit Prompt
+
+[![Pigeon photograph after a Qwen Image 2.1 edit requesting light flash, feather detail and noise reduction](<https://pbs.twimg.com/media/HTOo3k6WAAAiqpk.jpg?name=orig>)](<https://x.com/ajaeger74/status/2104211489552740474>)
+
+A short edit instruction asks for higher resolution, restrained flash, finer feather detail and less noise without redesigning the subject.
+
+**Model:** Qwen-Image 2.1 · **Mode:** edit · **Inputs:** 1 image
+
+#### Prompt
+
+**Original prompt** · `en`
+
+```text
+high resolution, SMALL flash lighting on the pigeon, fine feather details, reduce noise
+```
+
+#### How to adapt it
+
+Keep the prompt compact: name the desired output resolution or clarity, one lighting correction, the texture that matters and the artifact to reduce. Add a preservation clause if composition drift appears.
+
+**Shared by:** [Andi Jaeger](<https://x.com/ajaeger74>)
+
+[Original post on X](<https://x.com/ajaeger74/status/2104211489552740474>) · [View in the MagicCreator gallery](<https://magiccreator.ai/qwen-image-2-1-prompts#pigeon-flash-detail-enhancement>)
+
+<a id="official-single-image-sunset-background"></a>
+
+### Replace a Photo Background With One Short Instruction
+
+The official single-image quick start shows that a direct background-change command can be enough for a basic edit.
+
+**Model:** Qwen-Image 2.1 · **Mode:** edit · **Inputs:** 1 image
+
+#### Prompt
+
+**Official quick-start prompt** · `en`
+
+```text
+Change the background to a sunset beach
+```
+
+#### How to adapt it
+
+Replace the destination setting and add only the constraints that matter, such as preserving the foreground subject, matching edge light or keeping the original crop.
+
+**Shared by:** Qwen
+
+[Original source](<https://github.com/QwenLM/Qwen-Image-2.1#image-editing-single-image>) · [View in the MagicCreator gallery](<https://magiccreator.ai/qwen-image-2-1-prompts#official-single-image-sunset-background>)
 
 <a id="creative-generation"></a>
 
@@ -785,6 +875,50 @@ Use the visible treatment as inspiration: imperfect phone framing, background mo
 **Shared by:** u/kosovack
 
 [Original source](<https://www.reddit.com/r/StableDiffusion/comments/1wnqy2k/tried_out_qwenimage21_today_and_the_prompt/>) · [View in the MagicCreator gallery](<https://magiccreator.ai/qwen-image-2-1-prompts#candid-phone-camera-gallery>)
+
+<a id="ordinary-smartphone-photo-set"></a>
+
+### Generate Four Convincingly Ordinary Smartphone Photos
+
+[![Qwen Image 2.1 holiday family self-timer photo with candid framing mistakes](<https://pbs.twimg.com/media/HTHEzG1bsAAYuTX.jpg?name=orig>)](<https://x.com/opener_ai/status/2103679016393924666>)
+
+Four complete prompts replace polished AI aesthetics with self-timer mistakes, ultra-wide distortion, direct flash and uneven restaurant lighting.
+
+**Model:** Qwen-Image 2.1 · **Mode:** generate · **Inputs:** None
+
+#### Prompts
+
+**Family self-timer prompt from image alt text** · `en`
+
+```text
+A holiday family photo taken with a phone on a self-timer in an apartment living room: exactly seven people from three generations squeezed onto and around a sofa. Grandfather is looking at something off to the side, one child is mid-blink, a teenager is half cut off at the frame edge, the mother is still adjusting her hair. Warm indoor lighting with a slight yellow cast, a festive table with food partly visible, slight tilt.
+```
+
+**Studio-apartment listing prompt from image alt text** · `en`
+
+```text
+A real-estate listing photo of a small studio apartment in Seoul, taken on a phone's ultra-wide camera from a corner of the room. Slight wide-angle distortion at the edges, the window is blown out white by daylight, a compact kitchen with a two-burner stove along one wall, a built-in wardrobe, a radiator, beige linoleum floor, and an empty bed frame. Clean but lived-in, no decoration, slightly cool white balance.
+```
+
+**Secondhand rice-cooker listing prompt from image alt text** · `en`
+
+```text
+A phone photo taken for a secondhand marketplace listing: a used white rice cooker placed on a living-room floor mat, shot from slightly above with the phone's flash on. Its power cord is coiled next to it with the original box behind it. Part of a sofa leg and a slipper are visible at the edge; the flash creates a hard shadow and a hot spot on the lid. Slightly off-center, no styling.
+```
+
+**Restaurant-review prompt from image alt text** · `en`
+
+```text
+An overhead phone photo for a restaurant review: a bubbling pot of kimchi stew on a portable gas burner at a Korean restaurant table, surrounded by small side dishes in stainless steel bowls, some already half-eaten, a bowl of rice, metal chopsticks and spoon, and a used napkin. Warm but uneven fluorescent lighting, slight steam haze on the lens, the edge of someone's sleeve in the corner.
+```
+
+#### How to adapt it
+
+Describe why the photo was taken, the phone lens or capture method, two or three believable imperfections and incidental edge details. Avoid quality-booster phrases that contradict the amateur look.
+
+**Shared by:** [Jin.B](<https://x.com/opener_ai>)
+
+[Original post on X](<https://x.com/opener_ai/status/2103679016393924666>) · [View in the MagicCreator gallery](<https://magiccreator.ai/qwen-image-2-1-prompts#ordinary-smartphone-photo-set>)
 
 <a id="suggest-a-prompt"></a>
 

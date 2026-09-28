@@ -9,15 +9,15 @@
 
 **[비주얼 갤러리 보기](<https://magiccreator.ai/ko/qwen-image-2-1-prompts>)** · [Qwen Image 2.1 사용해 보기](<https://magiccreator.ai/ko/model/qwen-image-2-1>) · [프롬프트 제안하기](<https://github.com/magiccreator-ai/awesome-qwen-image-2-1-prompts/issues/new?template=prompt-suggestion.md>)
 
-현재 엄선한 **29개의 프롬프트와 사례**를 수록했습니다 (출처 최종 확인일: **2026-09-26**). 이미지와 프롬프트의 권리 및 크레딧은 원작자에게 있습니다. 수록되었다고 해서 MagicCreator가 모든 결과를 독립적으로 재현했다는 뜻은 아닙니다.
+현재 엄선한 **34개의 프롬프트와 사례**를 수록했습니다 (출처 최종 확인일: **2026-09-28**). 이미지와 프롬프트의 권리 및 크레딧은 원작자에게 있습니다. 수록되었다고 해서 MagicCreator가 모든 결과를 독립적으로 재현했다는 뜻은 아닙니다.
 
 ## 목차
 
 - [투명 에셋](#transparent-assets) (2)
-- [다중 참조 구성](#multi-reference) (5)
-- [텍스트와 레이아웃](#text-and-layout) (8)
-- [정밀 편집](#precise-edits) (4)
-- [창의적 생성](#creative-generation) (10)
+- [다중 참조 구성](#multi-reference) (6)
+- [텍스트와 레이아웃](#text-and-layout) (9)
+- [정밀 편집](#precise-edits) (6)
+- [창의적 생성](#creative-generation) (11)
 - [프롬프트 제안하기](#suggest-a-prompt)
 
 <a id="transparent-assets"></a>
@@ -205,6 +205,26 @@ Keep the character and pose in <image1> unchanged, put this Rolex wristwatch fro
 **공유자:** u/Hoje-Na-IA
 
 [원본 출처](<https://www.reddit.com/r/StableDiffusion/comments/1wokni7/qwen_image_21_is_an_editing_beast/>) · [MagicCreator 갤러리에서 보기](<https://magiccreator.ai/ko/qwen-image-2-1-prompts#preserve-shape-product-swaps>)
+
+<a id="identity-board-two-reference-poster"></a>
+
+### 정체성 보드를 만들고 두 장 참조 포스터에 재사용하기
+
+[![캐릭터 정체성 시트, 하드웨어 참조, 측정값 텍스트 블록을 결합한 Qwen Image 2.1 포스터](<https://pbs.twimg.com/media/HSxuRpCb0AAMFCW.jpg?name=orig>)](<https://x.com/yume_arasaki/status/2102176739359404499>)
+
+로컬 워크플로로 캐릭터 참조 한 장에서 표정, 턴어라운드, 동작 자세를 만든 뒤 그 시트와 하드웨어 사진을 텍스트가 많은 포스터에 결합합니다.
+
+**모델:** Qwen-Image 2.1 INT8 · **모드:** 워크플로 · **입력:** 2개 이미지
+
+_크리에이터가 이 예시에 재사용 가능한 프롬프트를 공개하지 않았습니다._
+
+#### 응용 방법
+
+먼저 정체성, 머리카락, 눈, 의상, 색상을 고정하는 보존 조건으로 참조 보드를 만드세요. 다음 단계에서 보드와 제품 사진에 서로 다른 역할을 지정하고 정확한 문구를 명확히 구분된 텍스트 블록에 배치하세요.
+
+**공유자:** [Yume\_X](<https://x.com/yume_arasaki>)
+
+[X 원본 게시물](<https://x.com/yume_arasaki/status/2102176739359404499>) · [MagicCreator 갤러리에서 보기](<https://magiccreator.ai/ko/qwen-image-2-1-prompts#identity-board-two-reference-poster>)
 
 <a id="text-and-layout"></a>
 
@@ -422,6 +442,26 @@ A surreal nighttime photograph of a small roadside diner in the American desert,
 
 [X 원본 게시물](<https://x.com/cocktailpeanut/status/2102177280831410461>) · [MagicCreator 갤러리에서 보기](<https://magiccreator.ai/ko/qwen-image-2-1-prompts#moonlite-desert-diner>)
 
+<a id="int8-bf16-same-seed-spot-check"></a>
+
+### 같은 프롬프트와 시드로 INT8과 BF16 비교하기
+
+[![INT8, BF16 DiT, 전체 BF16을 같은 시드로 비교한 Qwen Image 2.1 출력](<https://pbs.twimg.com/media/HTLMrFkXMAAXaX5.jpg?name=orig>)](<https://x.com/sekiriously/status/2103969321890295976>)
+
+세 가지 정밀도 단계의 간이 검사로 프롬프트, 시드, 스텝 수를 고정하고 1024와 네이티브 2K에서 타이포그래피, 투명도, 레이아웃, 세부 묘사를 비교합니다.
+
+**모델:** Qwen-Image 2.1 INT8 and BF16 · **모드:** 워크플로 · **입력:** 1개 이미지
+
+_크리에이터가 이 예시에 재사용 가능한 프롬프트를 공개하지 않았습니다._
+
+#### 응용 방법
+
+공정한 양자화 검사를 위해 프롬프트, 시드, sampler, scheduler, step 수, 해상도를 고정하세요. 속도나 메모리 절감을 판단하기 전에 정확한 텍스트, 알파 가장자리, 작은 간판, 구도, 1:1 크롭을 비교하세요.
+
+**공유자:** [Seki](<https://x.com/sekiriously>)
+
+[X 원본 게시물](<https://x.com/sekiriously/status/2103969321890295976>) · [MagicCreator 갤러리에서 보기](<https://magiccreator.ai/ko/qwen-image-2-1-prompts#int8-bf16-same-seed-spot-check>)
+
 <a id="precise-edits"></a>
 
 ## 정밀 편집
@@ -525,6 +565,56 @@ _크리에이터가 이 예시에 재사용 가능한 프롬프트를 공개하�
 **공유자:** [Photogenic Weekend](<https://x.com/PhotogenicWeekE>)
 
 [X 원본 게시물](<https://x.com/PhotogenicWeekE/status/2102156290172879136>) · [MagicCreator 갤러리에서 보기](<https://magiccreator.ai/ko/qwen-image-2-1-prompts#sketch-to-realistic-character>)
+
+<a id="pigeon-flash-detail-enhancement"></a>
+
+### 네 가지 요소의 편집 프롬프트로 비둘기 사진 개선하기
+
+[![약한 플래시, 깃털 디테일, 노이즈 감소를 요청해 Qwen Image 2.1로 편집한 비둘기 사진](<https://pbs.twimg.com/media/HTOo3k6WAAAiqpk.jpg?name=orig>)](<https://x.com/ajaeger74/status/2104211489552740474>)
+
+짧은 편집 지시로 피사체를 다시 디자인하지 않고 고해상도, 절제된 플래시, 세밀한 깃털, 노이즈 감소를 요청합니다.
+
+**모델:** Qwen-Image 2.1 · **모드:** 편집 · **입력:** 1개 이미지
+
+#### 프롬프트
+
+**원본 프롬프트** · `en`
+
+```text
+high resolution, SMALL flash lighting on the pigeon, fine feather details, reduce noise
+```
+
+#### 응용 방법
+
+프롬프트를 간결하게 유지하면서 원하는 해상감, 조명 보정 하나, 중요한 질감, 줄일 아티팩트를 지정하세요. 구도가 흔들리면 보존 조건을 추가하세요.
+
+**공유자:** [Andi Jaeger](<https://x.com/ajaeger74>)
+
+[X 원본 게시물](<https://x.com/ajaeger74/status/2104211489552740474>) · [MagicCreator 갤러리에서 보기](<https://magiccreator.ai/ko/qwen-image-2-1-prompts#pigeon-flash-detail-enhancement>)
+
+<a id="official-single-image-sunset-background"></a>
+
+### 짧은 한 문장으로 사진 배경 교체하기
+
+공식 단일 이미지 빠른 시작 예시는 기본 편집에 직접적인 배경 변경 명령만으로도 충분할 수 있음을 보여 줍니다.
+
+**모델:** Qwen-Image 2.1 · **모드:** 편집 · **입력:** 1개 이미지
+
+#### 프롬프트
+
+**공식 빠른 시작 프롬프트** · `en`
+
+```text
+Change the background to a sunset beach
+```
+
+#### 응용 방법
+
+목표 환경을 바꾸고 전경 피사체 보존, 가장자리 빛 맞추기, 원본 크롭 유지처럼 실제로 필요한 제약만 추가하세요.
+
+**공유자:** Qwen
+
+[원본 출처](<https://github.com/QwenLM/Qwen-Image-2.1#image-editing-single-image>) · [MagicCreator 갤러리에서 보기](<https://magiccreator.ai/ko/qwen-image-2-1-prompts#official-single-image-sunset-background>)
 
 <a id="creative-generation"></a>
 
@@ -785,6 +875,50 @@ _크리에이터가 이 예시에 재사용 가능한 프롬프트를 공개하�
 **공유자:** u/kosovack
 
 [원본 출처](<https://www.reddit.com/r/StableDiffusion/comments/1wnqy2k/tried_out_qwenimage21_today_and_the_prompt/>) · [MagicCreator 갤러리에서 보기](<https://magiccreator.ai/ko/qwen-image-2-1-prompts#candid-phone-camera-gallery>)
+
+<a id="ordinary-smartphone-photo-set"></a>
+
+### 설득력 있게 평범한 스마트폰 사진 네 장 생성하기
+
+[![자연스러운 프레이밍 실수가 담긴 Qwen Image 2.1 가족 셀프 타이머 사진](<https://pbs.twimg.com/media/HTHEzG1bsAAYuTX.jpg?name=orig>)](<https://x.com/opener_ai/status/2103679016393924666>)
+
+완전한 프롬프트 네 개로 세련된 AI 미학 대신 셀프 타이머 실수, 초광각 왜곡, 직광 플래시, 고르지 않은 식당 조명을 표현합니다.
+
+**모델:** Qwen-Image 2.1 · **모드:** 생성 · **입력:** 없음
+
+#### 프롬프트
+
+**이미지 대체 텍스트의 가족 셀프 타이머 프롬프트** · `en`
+
+```text
+A holiday family photo taken with a phone on a self-timer in an apartment living room: exactly seven people from three generations squeezed onto and around a sofa. Grandfather is looking at something off to the side, one child is mid-blink, a teenager is half cut off at the frame edge, the mother is still adjusting her hair. Warm indoor lighting with a slight yellow cast, a festive table with food partly visible, slight tilt.
+```
+
+**이미지 대체 텍스트의 원룸 매물 사진 프롬프트** · `en`
+
+```text
+A real-estate listing photo of a small studio apartment in Seoul, taken on a phone's ultra-wide camera from a corner of the room. Slight wide-angle distortion at the edges, the window is blown out white by daylight, a compact kitchen with a two-burner stove along one wall, a built-in wardrobe, a radiator, beige linoleum floor, and an empty bed frame. Clean but lived-in, no decoration, slightly cool white balance.
+```
+
+**이미지 대체 텍스트의 중고 밥솥 게시물 프롬프트** · `en`
+
+```text
+A phone photo taken for a secondhand marketplace listing: a used white rice cooker placed on a living-room floor mat, shot from slightly above with the phone's flash on. Its power cord is coiled next to it with the original box behind it. Part of a sofa leg and a slipper are visible at the edge; the flash creates a hard shadow and a hot spot on the lid. Slightly off-center, no styling.
+```
+
+**이미지 대체 텍스트의 식당 리뷰 프롬프트** · `en`
+
+```text
+An overhead phone photo for a restaurant review: a bubbling pot of kimchi stew on a portable gas burner at a Korean restaurant table, surrounded by small side dishes in stainless steel bowls, some already half-eaten, a bowl of rice, metal chopsticks and spoon, and a used napkin. Warm but uneven fluorescent lighting, slight steam haze on the lens, the edge of someone's sleeve in the corner.
+```
+
+#### 응용 방법
+
+사진을 찍은 목적, 휴대폰 렌즈나 촬영 방식, 현실적인 결함 두세 가지, 프레임 가장자리에 우연히 들어온 요소를 설명하세요. 아마추어다운 모습과 충돌하는 품질 향상 문구는 피하세요.
+
+**공유자:** [Jin.B](<https://x.com/opener_ai>)
+
+[X 원본 게시물](<https://x.com/opener_ai/status/2103679016393924666>) · [MagicCreator 갤러리에서 보기](<https://magiccreator.ai/ko/qwen-image-2-1-prompts#ordinary-smartphone-photo-set>)
 
 <a id="suggest-a-prompt"></a>
 

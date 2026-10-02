@@ -9,15 +9,15 @@ A curated collection of Qwen Image 2.1 prompts, workflows and widely shared exam
 
 **[Browse the visual gallery](<https://magiccreator.ai/qwen-image-2-1-prompts>)** · [Try Qwen Image 2.1](<https://magiccreator.ai/model/qwen-image-2-1>) · [Suggest a prompt](<https://github.com/magiccreator-ai/awesome-qwen-image-2-1-prompts/issues/new?template=prompt-suggestion.md>)
 
-The README currently includes **34 curated prompts and examples**, with sources reviewed through **2026-09-28**. Images and prompts remain attributed to their original creators. Inclusion does not mean MagicCreator independently reproduced every result.
+The README currently includes **38 curated prompts and examples**, with sources reviewed through **2026-10-02**. Images and prompts remain attributed to their original creators. Inclusion does not mean MagicCreator independently reproduced every result.
 
 ## Contents
 
 - [Transparent assets](#transparent-assets) (2)
-- [Multi-reference composition](#multi-reference) (6)
+- [Multi-reference composition](#multi-reference) (7)
 - [Text and layout](#text-and-layout) (9)
-- [Precise edits](#precise-edits) (6)
-- [Creative generation](#creative-generation) (11)
+- [Precise edits](#precise-edits) (7)
+- [Creative generation](#creative-generation) (13)
 - [Suggest a prompt](#suggest-a-prompt)
 
 <a id="transparent-assets"></a>
@@ -225,6 +225,26 @@ First make a reference board with a preserve clause for identity, hair, eyes, ou
 **Shared by:** [Yume\_X](<https://x.com/yume_arasaki>)
 
 [Original post on X](<https://x.com/yume_arasaki/status/2102176739359404499>) · [View in the MagicCreator gallery](<https://magiccreator.ai/qwen-image-2-1-prompts#identity-board-two-reference-poster>)
+
+<a id="three-reference-rose-dress"></a>
+
+### Transfer a Rose-Print Dress With Three References
+
+[![Qwen Image 2.1 fashion result with a black-and-white rose-print dress](<https://pbs.twimg.com/media/HToHDkJbgAEC7JN.jpg>)](<https://x.com/AIPixLab/status/2106005854365646881>)
+
+The creator assigns one image to face and hair and front/side fashion photos to the garment, reporting a detailed rose-print transfer without training a clothing LoRA. No complete prompt is published.
+
+**Model:** Qwen-Image 2.1 · **Mode:** edit · **Inputs:** 3 images
+
+_The creator did not publish a reusable prompt for this example._
+
+#### How to adapt it
+
+Separate identity references from garment references. Use front and side views to communicate the print and silhouette, while defining the new pose and composition in your own instruction.
+
+**Shared by:** [AI写真ラボ / AIバーチャルカメラマン](<https://x.com/AIPixLab>)
+
+[Original post on X](<https://x.com/AIPixLab/status/2106005854365646881>) · [View in the MagicCreator gallery](<https://magiccreator.ai/qwen-image-2-1-prompts#three-reference-rose-dress>)
 
 <a id="text-and-layout"></a>
 
@@ -616,6 +636,26 @@ Replace the destination setting and add only the constraints that matter, such a
 
 [Original source](<https://github.com/QwenLM/Qwen-Image-2.1#image-editing-single-image>) · [View in the MagicCreator gallery](<https://magiccreator.ai/qwen-image-2-1-prompts#official-single-image-sunset-background>)
 
+<a id="interactive-photo-relighting"></a>
+
+### Relight a Photo With Movable Colored Lights
+
+[![Video cover of the Qwen Image 2.1 relighting app with colored-light position controls](<https://pbs.twimg.com/amplify_video_thumb/2105326341579313152/img/6JXiS0Spkq6kRA_k.jpg>)](<https://x.com/linoy_tsaban/status/2105326369467150382>)
+
+Linoy Tsaban demonstrates an open-source relighting app built on Qwen Image 2.1. The video preview shows light-position controls; accelerated paths use Pruna or Viggle LoRAs rather than only the base model.
+
+**Model:** Qwen-Image 2.1 + optional Pruna / Viggle LoRA · **Mode:** workflow · **Inputs:** 1 image
+
+_The creator did not publish a reusable prompt for this example._
+
+#### How to adapt it
+
+Open the linked creator post for the Hugging Face app. Place a colored light, adjust its position and compare the generated shadows with the original. The demonstrated intensity blend is available with Viggle; no reusable prompt is published in the post.
+
+**Shared by:** [Linoy Tsaban](<https://x.com/linoy_tsaban>)
+
+[Original post on X](<https://x.com/linoy_tsaban/status/2105326369467150382>) · [View in the MagicCreator gallery](<https://magiccreator.ai/qwen-image-2-1-prompts#interactive-photo-relighting>)
+
 <a id="creative-generation"></a>
 
 ## Creative generation
@@ -919,6 +959,58 @@ Describe why the photo was taken, the phone lens or capture method, two or three
 **Shared by:** [Jin.B](<https://x.com/opener_ai>)
 
 [Original post on X](<https://x.com/opener_ai/status/2103679016393924666>) · [View in the MagicCreator gallery](<https://magiccreator.ai/qwen-image-2-1-prompts#ordinary-smartphone-photo-set>)
+
+<a id="voxel-desert-river-city"></a>
+
+### Build a Voxel Desert City With Hanging Gardens
+
+[![Voxel-style desert river city with a stepped temple, hanging gardens and selective focus](<https://pbs.twimg.com/media/HTmAVfFXoAA9RCh.jpg>)](<https://x.com/Brjen/status/2105855787696324699>)
+
+An author-reported local RTX 3090 render uses a Qwen 3.8 Flash Next-written prompt to coordinate a stepped temple, terraced gardens, river and miniature depth of field.
+
+**Model:** Qwen-Image 2.1 · **Mode:** generate · **Inputs:** None
+
+#### Prompt
+
+**Original AI-written prompt** · `en`
+
+```text
+Voxel art diorama of an ancient desert river city with a great stepped temple tower and terraced hanging gardens at dusk, 16:9 elevated map view, fine high-resolution voxel construction: every landform, structure, plant, animal, figure and particle in the frame is built out of small hard-edged cubes, crisp cubic geometry, visible cube seams, no smooth surfaces, no rounded forms. A seven-tiered stepped temple tower of mudbrick and glazed cubes in ochre, brown and deep blue rises at one side, each cube terrace faced with a stepped cube ramp and rows of small cube niches, its summit shrine of glazed blue cube tiles lit by warm lamp cubes. On the neighbouring hill terraced cube gardens climb in stacked cube planting beds full of green cube crops, date palm cubes and flowering cube shrubs, with hanging cube vines spilling over cube arches, a cube aqueduct crossing a gap, and cube screw-pumps lifting water from the river into the upper cube beds, a cube pavilion and walled cube park at their top. The city spreads between them as a grid of small brown cube houses with flat cube roofs, courtyard cubes and cube granaries, cut by a wide processional way of pale cube paving carrying tiny figure cubes, standard-bearer cubes, cart cubes with cube wheels and caravans of pack-animal cubes streaming through a great cube gate flanked by two cube towers. A broad river of deep blue cube water runs along the far side with reed cube boats, cube reed marshes, mudbrick cube quays and a cube bridge of arches, flat cube dunes closing the horizon. Dusk sky in violet, amber and rose cube bands with the first star cubes appearing, warm lamp glow on the glazed cube faces and long cube shadows stretched across the processional way. Tilt-shift miniature-model photography, strong selective focus band across the temple tower and gardens, soft blurred voxel detail in the extreme foreground city grid and far dunes, shallow depth of field, sharp micro-contrast on in-focus cubes, high detail. No text, no lettering, no logos, no watermark.
+```
+
+#### How to adapt it
+
+Keep the cube-based material rule consistent across buildings, plants, water and figures. Replace the city landmarks together, then specify one focal band and a restrained dusk palette.
+
+**Shared by:** [Brian](<https://x.com/Brjen>)
+
+[Original post on X](<https://x.com/Brjen/status/2105855787696324699>) · [View in the MagicCreator gallery](<https://magiccreator.ai/qwen-image-2-1-prompts#voxel-desert-river-city>)
+
+<a id="minimal-manatee-lagoon"></a>
+
+### Try a Minimal Sunlit Lagoon Prompt
+
+[![Shared local Qwen Image 2.1 output showing a sloth on a leaf beside a manatee in a sunny lagoon](<https://pbs.twimg.com/media/HTdqimaWUAACAeg.jpg>)](<https://x.com/ericcurtin17/status/2105268658645893499>)
+
+A short prompt from a local llmman demonstration. The shared image contains both a manatee and a sloth, so it illustrates the reported output rather than exact subject control.
+
+**Model:** Qwen-Image 2.1 · **Mode:** generate · **Inputs:** None
+
+#### Prompt
+
+**Published command prompt** · `en`
+
+```text
+A manatee in a sunlit lagoon
+```
+
+#### How to adapt it
+
+Start with a subject and setting, then add camera and lighting only as needed. Specify the exact animal count and species if extra subjects would make the result unusable.
+
+**Shared by:** [Eric Curtin](<https://x.com/ericcurtin17>)
+
+[Original post on X](<https://x.com/ericcurtin17/status/2105268658645893499>) · [View in the MagicCreator gallery](<https://magiccreator.ai/qwen-image-2-1-prompts#minimal-manatee-lagoon>)
 
 <a id="suggest-a-prompt"></a>
 

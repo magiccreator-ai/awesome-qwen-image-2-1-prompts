@@ -9,15 +9,15 @@
 
 **[비주얼 갤러리 보기](<https://magiccreator.ai/ko/qwen-image-2-1-prompts>)** · [Qwen Image 2.1 사용해 보기](<https://magiccreator.ai/ko/model/qwen-image-2-1>) · [프롬프트 제안하기](<https://github.com/magiccreator-ai/awesome-qwen-image-2-1-prompts/issues/new?template=prompt-suggestion.md>)
 
-현재 엄선한 **34개의 프롬프트와 사례**를 수록했습니다 (출처 최종 확인일: **2026-09-28**). 이미지와 프롬프트의 권리 및 크레딧은 원작자에게 있습니다. 수록되었다고 해서 MagicCreator가 모든 결과를 독립적으로 재현했다는 뜻은 아닙니다.
+현재 엄선한 **38개의 프롬프트와 사례**를 수록했습니다 (출처 최종 확인일: **2026-10-02**). 이미지와 프롬프트의 권리 및 크레딧은 원작자에게 있습니다. 수록되었다고 해서 MagicCreator가 모든 결과를 독립적으로 재현했다는 뜻은 아닙니다.
 
 ## 목차
 
 - [투명 에셋](#transparent-assets) (2)
-- [다중 참조 구성](#multi-reference) (6)
+- [다중 참조 구성](#multi-reference) (7)
 - [텍스트와 레이아웃](#text-and-layout) (9)
-- [정밀 편집](#precise-edits) (6)
-- [창의적 생성](#creative-generation) (11)
+- [정밀 편집](#precise-edits) (7)
+- [창의적 생성](#creative-generation) (13)
 - [프롬프트 제안하기](#suggest-a-prompt)
 
 <a id="transparent-assets"></a>
@@ -225,6 +225,26 @@ _크리에이터가 이 예시에 재사용 가능한 프롬프트를 공개하�
 **공유자:** [Yume\_X](<https://x.com/yume_arasaki>)
 
 [X 원본 게시물](<https://x.com/yume_arasaki/status/2102176739359404499>) · [MagicCreator 갤러리에서 보기](<https://magiccreator.ai/ko/qwen-image-2-1-prompts#identity-board-two-reference-poster>)
+
+<a id="three-reference-rose-dress"></a>
+
+### 참조 이미지 세 장으로 장미 무늬 드레스 입히기
+
+[![검정과 흰색 장미 무늬 드레스를 보여주는 Qwen Image 2.1 패션 결과](<https://pbs.twimg.com/media/HToHDkJbgAEC7JN.jpg>)](<https://x.com/AIPixLab/status/2106005854365646881>)
+
+제작자는 얼굴과 머리카락에 한 장, 의상에 정면과 측면 패션 사진을 사용해 의상 LoRA 학습 없이 섬세한 장미 무늬를 옮겼다고 보고합니다. 전체 프롬프트는 공개되지 않았습니다.
+
+**모델:** Qwen-Image 2.1 · **모드:** 편집 · **입력:** 3개 이미지
+
+_크리에이터가 이 예시에 재사용 가능한 프롬프트를 공개하지 않았습니다._
+
+#### 응용 방법
+
+인물 참조와 의상 참조를 분리하세요. 정면과 측면 사진으로 무늬와 실루엣을 전달하고 새로운 포즈와 구도는 직접 지시하세요.
+
+**공유자:** [AI写真ラボ / AIバーチャルカメラマン](<https://x.com/AIPixLab>)
+
+[X 원본 게시물](<https://x.com/AIPixLab/status/2106005854365646881>) · [MagicCreator 갤러리에서 보기](<https://magiccreator.ai/ko/qwen-image-2-1-prompts#three-reference-rose-dress>)
 
 <a id="text-and-layout"></a>
 
@@ -616,6 +636,26 @@ Change the background to a sunset beach
 
 [원본 출처](<https://github.com/QwenLM/Qwen-Image-2.1#image-editing-single-image>) · [MagicCreator 갤러리에서 보기](<https://magiccreator.ai/ko/qwen-image-2-1-prompts#official-single-image-sunset-background>)
 
+<a id="interactive-photo-relighting"></a>
+
+### 이동 가능한 색상 조명으로 사진 다시 비추기
+
+[![색상 조명 위치 제어가 있는 Qwen Image 2.1 재조명 앱 영상 표지](<https://pbs.twimg.com/amplify_video_thumb/2105326341579313152/img/6JXiS0Spkq6kRA_k.jpg>)](<https://x.com/linoy_tsaban/status/2105326369467150382>)
+
+Linoy Tsaban이 Qwen Image 2.1 기반의 오픈소스 재조명 앱을 시연합니다. 영상 미리보기에는 조명 위치 제어가 보이며 가속 모드는 Pruna 또는 Viggle LoRA를 사용합니다.
+
+**모델:** Qwen-Image 2.1 + optional Pruna / Viggle LoRA · **모드:** 워크플로 · **입력:** 1개 이미지
+
+_크리에이터가 이 예시에 재사용 가능한 프롬프트를 공개하지 않았습니다._
+
+#### 응용 방법
+
+연결된 제작자 게시물에서 Hugging Face 앱을 여세요. 색상 조명을 배치하고 위치를 조절한 뒤 생성된 그림자를 원본과 비교하세요. 시연된 강도 혼합은 Viggle에서 지원됩니다. 게시물에는 재사용 가능한 프롬프트가 없습니다.
+
+**공유자:** [Linoy Tsaban](<https://x.com/linoy_tsaban>)
+
+[X 원본 게시물](<https://x.com/linoy_tsaban/status/2105326369467150382>) · [MagicCreator 갤러리에서 보기](<https://magiccreator.ai/ko/qwen-image-2-1-prompts#interactive-photo-relighting>)
+
 <a id="creative-generation"></a>
 
 ## 창의적 생성
@@ -919,6 +959,58 @@ An overhead phone photo for a restaurant review: a bubbling pot of kimchi stew o
 **공유자:** [Jin.B](<https://x.com/opener_ai>)
 
 [X 원본 게시물](<https://x.com/opener_ai/status/2103679016393924666>) · [MagicCreator 갤러리에서 보기](<https://magiccreator.ai/ko/qwen-image-2-1-prompts#ordinary-smartphone-photo-set>)
+
+<a id="voxel-desert-river-city"></a>
+
+### 복셀 사막 도시와 공중 정원 만들기
+
+[![계단식 신전과 공중 정원, 선택적 초점이 있는 복셀 스타일 사막 강변 도시](<https://pbs.twimg.com/media/HTmAVfFXoAA9RCh.jpg>)](<https://x.com/Brjen/status/2105855787696324699>)
+
+제작자가 RTX 3090에서 로컬로 생성했다고 보고한 사례입니다. Qwen 3.8 Flash Next가 작성한 프롬프트로 계단식 신전, 층층이 쌓인 정원, 강, 미니어처 심도를 구성합니다.
+
+**모델:** Qwen-Image 2.1 · **모드:** 생성 · **입력:** 없음
+
+#### 프롬프트
+
+**AI가 작성한 원본 프롬프트** · `en`
+
+```text
+Voxel art diorama of an ancient desert river city with a great stepped temple tower and terraced hanging gardens at dusk, 16:9 elevated map view, fine high-resolution voxel construction: every landform, structure, plant, animal, figure and particle in the frame is built out of small hard-edged cubes, crisp cubic geometry, visible cube seams, no smooth surfaces, no rounded forms. A seven-tiered stepped temple tower of mudbrick and glazed cubes in ochre, brown and deep blue rises at one side, each cube terrace faced with a stepped cube ramp and rows of small cube niches, its summit shrine of glazed blue cube tiles lit by warm lamp cubes. On the neighbouring hill terraced cube gardens climb in stacked cube planting beds full of green cube crops, date palm cubes and flowering cube shrubs, with hanging cube vines spilling over cube arches, a cube aqueduct crossing a gap, and cube screw-pumps lifting water from the river into the upper cube beds, a cube pavilion and walled cube park at their top. The city spreads between them as a grid of small brown cube houses with flat cube roofs, courtyard cubes and cube granaries, cut by a wide processional way of pale cube paving carrying tiny figure cubes, standard-bearer cubes, cart cubes with cube wheels and caravans of pack-animal cubes streaming through a great cube gate flanked by two cube towers. A broad river of deep blue cube water runs along the far side with reed cube boats, cube reed marshes, mudbrick cube quays and a cube bridge of arches, flat cube dunes closing the horizon. Dusk sky in violet, amber and rose cube bands with the first star cubes appearing, warm lamp glow on the glazed cube faces and long cube shadows stretched across the processional way. Tilt-shift miniature-model photography, strong selective focus band across the temple tower and gardens, soft blurred voxel detail in the extreme foreground city grid and far dunes, shallow depth of field, sharp micro-contrast on in-focus cubes, high detail. No text, no lettering, no logos, no watermark.
+```
+
+#### 응용 방법
+
+건물, 식물, 물, 인물에 동일한 정육면체 재질 규칙을 유지하세요. 도시의 주요 건축물을 함께 교체한 뒤 초점이 맞는 영역과 절제된 황혼 색상을 지정하세요.
+
+**공유자:** [Brian](<https://x.com/Brjen>)
+
+[X 원본 게시물](<https://x.com/Brjen/status/2105855787696324699>) · [MagicCreator 갤러리에서 보기](<https://magiccreator.ai/ko/qwen-image-2-1-prompts#voxel-desert-river-city>)
+
+<a id="minimal-manatee-lagoon"></a>
+
+### 짧은 프롬프트로 햇빛이 비치는 석호 시도하기
+
+[![햇빛이 비치는 석호에서 잎 위의 나무늘보와 매너티를 보여주는 로컬 Qwen Image 2.1 공유 결과](<https://pbs.twimg.com/media/HTdqimaWUAACAeg.jpg>)](<https://x.com/ericcurtin17/status/2105268658645893499>)
+
+로컬 llmman 시연에서 공개한 짧은 프롬프트입니다. 공유 이미지에는 매너티와 나무늘보가 함께 있어 정확한 대상 제어가 아닌 제작자가 보고한 결과를 보여줍니다.
+
+**모델:** Qwen-Image 2.1 · **모드:** 생성 · **입력:** 없음
+
+#### 프롬프트
+
+**공개 명령어의 프롬프트** · `en`
+
+```text
+A manatee in a sunlit lagoon
+```
+
+#### 응용 방법
+
+대상과 장소부터 시작하고 필요할 때만 카메라와 조명을 추가하세요. 추가 동물이 결과를 망친다면 동물의 정확한 수와 종을 명시하세요.
+
+**공유자:** [Eric Curtin](<https://x.com/ericcurtin17>)
+
+[X 원본 게시물](<https://x.com/ericcurtin17/status/2105268658645893499>) · [MagicCreator 갤러리에서 보기](<https://magiccreator.ai/ko/qwen-image-2-1-prompts#minimal-manatee-lagoon>)
 
 <a id="suggest-a-prompt"></a>
 

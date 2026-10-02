@@ -9,15 +9,15 @@
 
 **[ビジュアルギャラリーを見る](<https://magiccreator.ai/ja/qwen-image-2-1-prompts>)** · [Qwen Image 2.1を試す](<https://magiccreator.ai/ja/model/qwen-image-2-1>) · [プロンプトを推薦する](<https://github.com/magiccreator-ai/awesome-qwen-image-2-1-prompts/issues/new?template=prompt-suggestion.md>)
 
-現在、厳選した**34件のプロンプトと作例**を掲載（出典の最新確認日：**2026-09-28**）。画像とプロンプトの権利・クレジットは元の作者に帰属します。掲載は、MagicCreatorが各結果を独自に再現したことを意味しません。
+現在、厳選した**38件のプロンプトと作例**を掲載（出典の最新確認日：**2026-10-02**）。画像とプロンプトの権利・クレジットは元の作者に帰属します。掲載は、MagicCreatorが各結果を独自に再現したことを意味しません。
 
 ## 目次
 
 - [透明素材](#transparent-assets) (2)
-- [複数参照画像](#multi-reference) (6)
+- [複数参照画像](#multi-reference) (7)
 - [文字・レイアウト](#text-and-layout) (9)
-- [精密な編集](#precise-edits) (6)
-- [クリエイティブ生成](#creative-generation) (11)
+- [精密な編集](#precise-edits) (7)
+- [クリエイティブ生成](#creative-generation) (13)
 - [プロンプトを推薦する](#suggest-a-prompt)
 
 <a id="transparent-assets"></a>
@@ -225,6 +225,26 @@ _作者は、この事例で再利用できるプロンプトを公開してい�
 **作者:** [Yume\_X](<https://x.com/yume_arasaki>)
 
 [Xの元投稿](<https://x.com/yume_arasaki/status/2102176739359404499>) · [MagicCreatorギャラリーで見る](<https://magiccreator.ai/ja/qwen-image-2-1-prompts#identity-board-two-reference-poster>)
+
+<a id="three-reference-rose-dress"></a>
+
+### 3枚の参照画像でバラ柄のドレスを着せる
+
+[![黒と白のバラ柄ドレスを着せたQwen Image 2.1のファッション作例](<https://pbs.twimg.com/media/HToHDkJbgAEC7JN.jpg>)](<https://x.com/AIPixLab/status/2106005854365646881>)
+
+顔と髪に1枚、衣服に正面と側面の写真を割り当て、衣服LoRAを学習せずに細かなバラ柄を再現したと作者が報告しています。完全なプロンプトは公開されていません。
+
+**モデル:** Qwen-Image 2.1 · **モード:** 編集 · **入力:** 3枚の画像
+
+_作者は、この事例で再利用できるプロンプトを公開していません。_
+
+#### 応用方法
+
+本人性の参照と衣服の参照を分けます。正面と側面の画像で柄とシルエットを伝え、新しいポーズと構図は自分の指示で定義してください。
+
+**作者:** [AI写真ラボ / AIバーチャルカメラマン](<https://x.com/AIPixLab>)
+
+[Xの元投稿](<https://x.com/AIPixLab/status/2106005854365646881>) · [MagicCreatorギャラリーで見る](<https://magiccreator.ai/ja/qwen-image-2-1-prompts#three-reference-rose-dress>)
 
 <a id="text-and-layout"></a>
 
@@ -616,6 +636,26 @@ Change the background to a sunset beach
 
 [元の出典](<https://github.com/QwenLM/Qwen-Image-2.1#image-editing-single-image>) · [MagicCreatorギャラリーで見る](<https://magiccreator.ai/ja/qwen-image-2-1-prompts#official-single-image-sunset-background>)
 
+<a id="interactive-photo-relighting"></a>
+
+### 動かせる色付きライトで写真を再照明する
+
+[![色付きライトの位置を操作するQwen Image 2.1再照明アプリの動画カバー](<https://pbs.twimg.com/amplify_video_thumb/2105326341579313152/img/6JXiS0Spkq6kRA_k.jpg>)](<https://x.com/linoy_tsaban/status/2105326369467150382>)
+
+Linoy TsabanによるQwen Image 2.1ベースのオープンソース再照明アプリです。動画プレビューにはライト位置の操作が映り、高速化モードはPrunaまたはViggleのLoRAを使用します。
+
+**モデル:** Qwen-Image 2.1 + optional Pruna / Viggle LoRA · **モード:** ワークフロー · **入力:** 1枚の画像
+
+_作者は、この事例で再利用できるプロンプトを公開していません。_
+
+#### 応用方法
+
+リンク先の作者投稿からHugging Faceアプリを開きます。色付きライトを置いて位置を調整し、生成された影を元画像と比較します。実演の強度ブレンドはViggleで利用できます。投稿に再利用可能なプロンプトはありません。
+
+**作者:** [Linoy Tsaban](<https://x.com/linoy_tsaban>)
+
+[Xの元投稿](<https://x.com/linoy_tsaban/status/2105326369467150382>) · [MagicCreatorギャラリーで見る](<https://magiccreator.ai/ja/qwen-image-2-1-prompts#interactive-photo-relighting>)
+
 <a id="creative-generation"></a>
 
 ## クリエイティブ生成
@@ -919,6 +959,58 @@ An overhead phone photo for a restaurant review: a bubbling pot of kimchi stew o
 **作者:** [Jin.B](<https://x.com/opener_ai>)
 
 [Xの元投稿](<https://x.com/opener_ai/status/2103679016393924666>) · [MagicCreatorギャラリーで見る](<https://magiccreator.ai/ja/qwen-image-2-1-prompts#ordinary-smartphone-photo-set>)
+
+<a id="voxel-desert-river-city"></a>
+
+### 体素の砂漠都市と空中庭園を描く
+
+[![階段状の神殿と空中庭園を含む、選択的にピントを合わせたボクセル風の砂漠都市](<https://pbs.twimg.com/media/HTmAVfFXoAA9RCh.jpg>)](<https://x.com/Brjen/status/2105855787696324699>)
+
+作者がRTX 3090でローカル生成した作例です。Qwen 3.8 Flash Nextが書いたプロンプトで、階段状の神殿、段々の庭園、川、ミニチュア風の被写界深度を指定しています。
+
+**モデル:** Qwen-Image 2.1 · **モード:** 生成 · **入力:** なし
+
+#### プロンプト
+
+**AIが書いた元のプロンプト** · `en`
+
+```text
+Voxel art diorama of an ancient desert river city with a great stepped temple tower and terraced hanging gardens at dusk, 16:9 elevated map view, fine high-resolution voxel construction: every landform, structure, plant, animal, figure and particle in the frame is built out of small hard-edged cubes, crisp cubic geometry, visible cube seams, no smooth surfaces, no rounded forms. A seven-tiered stepped temple tower of mudbrick and glazed cubes in ochre, brown and deep blue rises at one side, each cube terrace faced with a stepped cube ramp and rows of small cube niches, its summit shrine of glazed blue cube tiles lit by warm lamp cubes. On the neighbouring hill terraced cube gardens climb in stacked cube planting beds full of green cube crops, date palm cubes and flowering cube shrubs, with hanging cube vines spilling over cube arches, a cube aqueduct crossing a gap, and cube screw-pumps lifting water from the river into the upper cube beds, a cube pavilion and walled cube park at their top. The city spreads between them as a grid of small brown cube houses with flat cube roofs, courtyard cubes and cube granaries, cut by a wide processional way of pale cube paving carrying tiny figure cubes, standard-bearer cubes, cart cubes with cube wheels and caravans of pack-animal cubes streaming through a great cube gate flanked by two cube towers. A broad river of deep blue cube water runs along the far side with reed cube boats, cube reed marshes, mudbrick cube quays and a cube bridge of arches, flat cube dunes closing the horizon. Dusk sky in violet, amber and rose cube bands with the first star cubes appearing, warm lamp glow on the glazed cube faces and long cube shadows stretched across the processional way. Tilt-shift miniature-model photography, strong selective focus band across the temple tower and gardens, soft blurred voxel detail in the extreme foreground city grid and far dunes, shallow depth of field, sharp micro-contrast on in-focus cubes, high detail. No text, no lettering, no logos, no watermark.
+```
+
+#### 応用方法
+
+建物、植物、水、人物に共通する立方体の素材指定を維持します。都市のランドマークをまとめて置き換え、ピントの合う帯と夕暮れの配色を指定してください。
+
+**作者:** [Brian](<https://x.com/Brjen>)
+
+[Xの元投稿](<https://x.com/Brjen/status/2105855787696324699>) · [MagicCreatorギャラリーで見る](<https://magiccreator.ai/ja/qwen-image-2-1-prompts#voxel-desert-river-city>)
+
+<a id="minimal-manatee-lagoon"></a>
+
+### 短いプロンプトで日差しのあるラグーンを試す
+
+[![日差しのあるラグーンで、葉に乗るナマケモノとマナティーを描いたローカルQwen Image 2.1の共有出力](<https://pbs.twimg.com/media/HTdqimaWUAACAeg.jpg>)](<https://x.com/ericcurtin17/status/2105268658645893499>)
+
+ローカルのllmmanデモで公開された短いプロンプトです。共有画像にはマナティーとナマケモノの両方が含まれ、正確な被写体制御の証拠ではなく、作者が報告した出力を示します。
+
+**モデル:** Qwen-Image 2.1 · **モード:** 生成 · **入力:** なし
+
+#### プロンプト
+
+**公開コマンドのプロンプト** · `en`
+
+```text
+A manatee in a sunlit lagoon
+```
+
+#### 応用方法
+
+被写体と場所から始め、必要に応じてカメラと照明を追加します。余分な動物が困る場合は、動物の数と種類を明示してください。
+
+**作者:** [Eric Curtin](<https://x.com/ericcurtin17>)
+
+[Xの元投稿](<https://x.com/ericcurtin17/status/2105268658645893499>) · [MagicCreatorギャラリーで見る](<https://magiccreator.ai/ja/qwen-image-2-1-prompts#minimal-manatee-lagoon>)
 
 <a id="suggest-a-prompt"></a>
 
